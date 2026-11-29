@@ -1,4 +1,4 @@
-[ locked 30 fps / tested on Ipad A16 ]
+[ locked 30 fps / tested on Ipad A16 / Metal native renderer! ]
 
 Rexglue recomp. No source provided cause AI subscription is gone and i am too lazy to upload source myself =), sorry. Compiled ipa link below (because of 25MB github file limit). Game files from US/EU XBOX360 ISO, use xtafkit extractor if u are on MacOS.
 
